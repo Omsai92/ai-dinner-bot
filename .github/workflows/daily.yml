@@ -1,0 +1,29 @@
+name: Dinner reminder
+
+on:
+  schedule:
+    # Cron is in UTC. 23:45 UTC = 4:45 PM Pacific Daylight Time (summer).
+    # In winter (PST), aim for 00:45 UTC: change to "45 0 * * *".
+    # Scheduled slightly early on an odd minute: GitHub's top-of-hour cron slots
+    # are congested and often run late, so this lands near 5 PM.
+    #
+    # NOTE: if you enable the Vercel Cron in vercel.json (see the README —
+    # it fires much closer to on-time), DELETE this schedule block so you
+    # don't get the reminder twice. Keep workflow_dispatch for manual tests.
+    - cron: "45 23 * * *"
+  workflow_dispatch:   # lets you run it manually to test
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send dinner reminder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID_MEALS: ${{ secrets.TELEGRAM_CHAT_ID_MEALS }}
+        run: python send_dinner.py

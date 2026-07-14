@@ -1,0 +1,79 @@
+{
+  "Monday": {
+    "dish": "Cabbage sabji + daal + rice + quinoa + tofu",
+    "ingredients": [
+      "1 small cabbage, shredded",
+      "1 cup toor or moong dal",
+      "200-300g firm tofu, cubed",
+      "Onion, tomato, green chili, ginger-garlic",
+      "Mustard seeds, cumin, turmeric, curry leaves",
+      "Rice + quinoa"
+    ],
+    "note": "Pan-fry or air-fry the tofu for extra protein."
+  },
+  "Tuesday": {
+    "dish": "Paneer kadai with roti/rice",
+    "ingredients": [
+      "200g paneer (pasteurized), cubed",
+      "1-2 capsicum / bell pepper, cubed",
+      "2 onions, 3 tomatoes, ginger-garlic",
+      "Cumin, coriander powder, garam masala, kasuri methi, red chili",
+      "Wheat flour for roti (or rice)"
+    ],
+    "note": "Kadai paneer: capsicum, onion, tomato base. Use pasteurized paneer."
+  },
+  "Wednesday": {
+    "dish": "Kaddu sabji + daal + rice + quinoa + air-fried paneer",
+    "ingredients": [
+      "500g pumpkin (kaddu), cubed - for a dry sabji",
+      "1 cup toor or chana dal - separate daal",
+      "200g paneer for air frying",
+      "Onion, tomato, cumin, turmeric, garam masala",
+      "Rice + quinoa"
+    ],
+    "note": "Cook the kaddu as a dry sabji and keep the daal separate. Toss the paneer in oil and spice before air frying."
+  },
+  "Thursday": {
+    "dish": "Veggie paneer chila + sadhi khichdi + yogurt",
+    "ingredients": [
+      "1 cup besan (gram flour) for chila",
+      "Grated paneer + chopped onion, tomato, capsicum, coriander",
+      "1 cup rice + 1 cup moong dal for plain khichdi",
+      "Turmeric, cumin, ghee",
+      "Plain yogurt (pasteurized) on the side"
+    ],
+    "note": "Light and easy on the stomach - good for a tiring day."
+  },
+  "Friday": {
+    "dish": "Dodka (ridge gourd) sabji + daal + rice + quinoa + tofu",
+    "ingredients": [
+      "500g dodka / ridge gourd, chopped",
+      "1 cup toor or moong dal",
+      "200-300g firm tofu, cubed",
+      "Onion, tomato, green chili, ginger-garlic",
+      "Mustard seeds, cumin, turmeric",
+      "Rice + quinoa"
+    ],
+    "note": "Pan-fry or air-fry the tofu for extra protein."
+  },
+  "Saturday": {
+    "dish": "Idli + sambar + chutney + tofu",
+    "ingredients": [
+      "Idli batter (store-bought, or rice + urad dal if making fresh)",
+      "Sambar: toor dal, sambar powder, mixed veg, tamarind",
+      "Coconut chutney: coconut, green chili, roasted chana dal",
+      "200g tofu, cubed and pan/air-fried"
+    ],
+    "note": "Buying idli batter makes this a quick weekend dinner."
+  },
+  "Sunday": {
+    "dish": "Urad daal + bhakri + yogurt/taak",
+    "ingredients": [
+      "1 cup urad dal",
+      "Jowar or bajra flour for bhakri",
+      "Onion, garlic, cumin, turmeric, garam masala",
+      "Plain yogurt or buttermilk (taak)"
+    ],
+    "note": "Pasteurized yogurt/buttermilk to be safe."
+  }
+}

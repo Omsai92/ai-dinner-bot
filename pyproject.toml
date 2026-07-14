@@ -1,0 +1,10 @@
+# Vercel deployment config for the Telegram webhook (api/telegram.py).
+# The GitHub Actions scripts do not use this — they stay stdlib-only.
+[project]
+name = "ai-dinner-bot"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["anthropic>=0.40.0"]
+
+[tool.vercel]
+entrypoint = "api.telegram:handler"

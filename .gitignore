@@ -1,0 +1,11 @@
+# OS / editor junk
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Vercel CLI link artifacts and local env files (never commit secrets)
+.vercel
+.env*

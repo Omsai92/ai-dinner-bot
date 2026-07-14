@@ -1,0 +1,25 @@
+name: Grocery list
+
+on:
+  schedule:
+    # Cron is in UTC. 16:45 UTC = 9:45 AM Pacific Daylight Time (summer), on Saturday (day 6).
+    # Scheduled slightly early on an odd minute: GitHub's top-of-hour cron slots
+    # are congested and often run late, so this lands near 10 AM.
+    # In winter (PST), aim for 17:45 UTC: change to "45 17 * * 6".
+    - cron: "45 16 * * 6"
+  workflow_dispatch:   # lets you run it manually to test
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send grocery list
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID_MEALS: ${{ secrets.TELEGRAM_CHAT_ID_MEALS }}
+        run: python send_grocery.py
