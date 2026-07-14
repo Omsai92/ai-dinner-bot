@@ -133,13 +133,13 @@ Every edit lands as a commit in your fork — `git log` is your audit trail.
 
 ## Part 3 — On-time dinner via Vercel Cron (optional, 5 minutes)
 
-GitHub's scheduler is best-effort. Vercel Cron (free Hobby plan) fires within minutes of the schedule. `vercel.json` already defines the cron; you just need to arm it:
+GitHub's scheduler is best-effort with no promised upper bound. Vercel Cron on the free Hobby plan guarantees the run lands within the hour of your schedule (in practice, mine lands within minutes). `vercel.json` already defines the cron; you just need to arm it:
 
 1. Generate a secret: `openssl rand -hex 16`.
 2. Add it in Vercel as env var `CRON_SECRET` (Production) and redeploy.
 3. **Delete the `schedule:` block from `.github/workflows/daily.yml`** in your fork, or you'll get dinner twice.
 
-Vercel calls `GET /api/telegram` with `Authorization: Bearer $CRON_SECRET`; the function reads `meal_plan.json` from your fork and sends tonight's dinner. Note the Hobby plan allows 2 cron jobs that each run at most once a day — enough for dinner, while grocery and custom reminders stay on GitHub Actions where morning slots run close to on time.
+Vercel calls `GET /api/telegram` with `Authorization: Bearer $CRON_SECRET`; the function reads `meal_plan.json` from your fork and sends tonight's dinner. Hobby-plan cron jobs run at most once per day each — fine for dinner. Grocery and custom reminders stay on GitHub Actions, where the morning slots run close to on time anyway.
 
 ---
 
